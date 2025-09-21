@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simplynotes — Cute English Notes</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&family=Poppins:wght@600;700&family=Quicksand:wght@600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#F9C8E6" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <!-- Simple SVG logo -->
+        <svg width="44" height="44" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="2" y="3" width="20" height="14" rx="2" fill="#FFFFFF"/>
+          <path d="M6 7h12" stroke="#C4A1FF" stroke-width="1.2" stroke-linecap="round"/>
+          <circle cx="18" cy="6" r="1.6" fill="#FFEAA7"/>
+          <g transform="translate(3,3)"><path d="M2 12c2-2 4-3 6-3s4 1 6 3" stroke="#A7D8FF" stroke-width="1.2" fill="none"/></g>
+        </svg>
+        <span class="brand-text">Simplynotes</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#products">Shop</a>
+        <a href="#about">About</a>
+        <a href="#freebie">Freebie</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1> Cute Notes. Smart Studies. </h1>
+          <p class="lead">Character-themed English notes (Stitch, Hello Kitty, anime style) made to make studying fun and aesthetic.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#products">Shop Notes</a>
+            <a class="btn ghost" href="#freebie">Get a Free Sample</a>
+          </div>
+        </div>
+
+        <div class="hero-preview" aria-hidden="true">
+          <!-- product mockup stack -->
+          <div class="mockup stack">
+            <img src="assets/mockup-1.png" alt="Hello Kitty notes preview (replace me)" />
+            <img src="assets/mockup-2.png" alt="Stitch notes preview (replace me)" />
+            <img src="assets/mockup-3.png" alt="Anime notes preview (replace me)" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="products container">
+      <h2 class="section-title">Featured Packs</h2>
+      <p class="section-sub">Shop your favorite character-themed English note sets — instant digital downloads via Gumroad.</p>
+
+      <div class="grid">
+        <!-- Product Card 1 -->
+        <article class="card">
+          <img class="card-img" src="assets/product-stitch.png" alt="Stitch Grammar Pack preview" />
+          <div class="card-body">
+            <h3>Stitch Grammar Pack</h3>
+            <p>Grammar rules + cute examples, quizzes, and printable practice pages.</p>
+            <!-- REPLACE gumroad link below with your product URL -->
+            <a class="btn buy" target="_blank" rel="noopener" href="https://gumroad.com/your-stitch-product-link">Buy on Gumroad</a>
+          </div>
+        </article>
+
+        <!-- Product Card 2 -->
+        <article class="card">
+          <img class="card-img" src="assets/product-hello.png" alt="Hello Kitty Vocabulary Pack preview" />
+          <div class="card-body">
+            <h3>Hello Kitty Vocabulary Pack</h3>
+            <p>Themed vocab lists, flashcards, and cute printable study sets.</p>
+            <a class="btn buy" target="_blank" rel="noopener" href="https://gumroad.com/your-hello-product-link">Buy on Gumroad</a>
+          </div>
+        </article>
+
+        <!-- Product Card 3 -->
+        <article class="card">
+          <img class="card-img" src="assets/product-anime.png" alt="Anime Writing Pack preview" />
+          <div class="card-body">
+            <h3>Anime Writing Pack</h3>
+            <p>Writing prompts, structure guides, and sample paragraphs with themed art.</p>
+            <a class="btn buy" target="_blank" rel="noopener" href="https://gumroad.com/your-anime-product-link">Buy on Gumroad</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="more">
+        <a class="btn ghost" href="#all">See all products</a>
+      </div>
+    </section>
+
+    <!-- Freebie -->
+    <section id="freebie" class="freebie container">
+      <div class="freebie-inner">
+        <div class="freebie-copy">
+          <h2>Free Sample Page</h2>
+          <p>Grab a free Hello Kitty sample page to try before you buy — add it to your digital planner or print it out.</p>
+          <!-- Replace with Gumroad free product link OR an email capture -->
+          <a class="btn primary" target="_blank" rel="noopener" href="https://gumroad.com/your-free-product-link">Download Free Sample</a>
+        </div>
+        <div class="freebie-art">
+          <img src="assets/freebie-preview.png" alt="Free sample preview" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about container">
+      <h2 class="section-title">About Nai'Asia & Simplynotes</h2>
+      <div class="about-grid">
+        <div>
+          <p>Hi! I'm <strong>Nai’Asia</strong>, an 19-year-old creator who loves making studying pretty. Simplynotes started because studying felt boring — so I made notes that are cute, clear, and actually motivate you to open them.</p>
+          <p>Every pack blends helpful English content with playful designs inspired by kawaii and anime culture. I'm launching small, testing what you love, and planning more subjects soon!</p>
+        </div>
+        <div class="about-card">
+          <h4>Why Simplynotes?</h4>
+          <ul>
+            <li>Beautiful & functional notes</li>
+            <li>Instant digital downloads</li>
+            <li>Designed for students who love aesthetic stationery</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact container">
+      <h2 class="section-title">Get in touch</h2>
+      <p class="section-sub">Questions, custom requests, or collabs? Let's chat!</p>
+
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form" onsubmit="submitContact(event)">
+          <label>
+            Your name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Your email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+          <h4>Follow & Collab</h4>
+          <p>Instagram: <a href="https://www.instagram.com/ad0ree_nai?igsh=NmJlZGR4aWY1ejZk&utm_source=qr" target="_blank" rel="noopener">@ad0re_nai</a></p>
+          <p>TikTok: <a href="https://www.tiktok.com/@ad0ree_nai?_t=ZP-8zvNUoEUar8&_r=1" target="_blank" rel="noopener">@ad0re_nai</a></p>
+        
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Simplynotes — Cute Notes for Smarter Studies</p>
+      <nav class="footer-nav">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Modal for success -->
+  <div id="successModal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="close" aria-label="Close" onclick="closeModal()">✕</button>
+      <h3>Thanks! 💖</h3>
+      <p>Your message was sent. I’ll get back to you as soon as I can.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+  /* Simplynotes branding CSS starter
+   Colors, typography, layout, and playful accents.
+*/
+
+/* -------------------------
+   Variables / Branding
+   ------------------------- */
+:root{
+  --primary: #F9C8E6;   /* pastel pink */
+  --secondary: #A7D8FF; /* sky blue */
+  --highlight: #FFEAA7; /* creamy yellow */
+  --pop: #C4A1FF;       /* lavender */
+  --bg: #FFFFFF;
+  --text: #4A4A4A;
+  --muted: #7a7a7a;
+  --radius: 14px;
+  --max-width: 1100px;
+}
+
+/* Reset-ish */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color:var(--text);
+  background: linear-gradient(180deg, #fff 0%, #fff 60%, #FFF8FD 100%);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+/* Container */
+.container{
+  width:calc(100% - 32px);
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:32px 16px;
+}
+
+/* Header */
+.site-header{
+  background: linear-gradient(90deg, rgba(249,200,230,0.35), rgba(167,216,255,0.18));
+  position:sticky;
+  top:0;
+  z-index:40;
+  backdrop-filter: blur(4px);
+  border-bottom:1px solid rgba(0,0,0,0.04);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+.brand-text{font-family:"Quicksand", sans-serif;font-weight:700;font-size:1.1rem}
+.nav a{margin-left:16px;text-decoration:none;color:var(--text);font-weight:600}
+.nav .cta{background:var(--pop);padding:8px 12px;border-radius:10px;color:white}
+
+/* Hero */
+.hero{padding:48px 0}
+.hero-inner{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:center}
+.hero h1{font-family:"Poppins",sans-serif;font-size:2.2rem;margin:0}
+.lead{color:var(--muted);margin-top:10px}
+.hero-cta{margin-top:18px}
+.btn{
+  display:inline-block;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:700;border:0;cursor:pointer;
+  transition:transform .14s ease, box-shadow .14s ease;
+}
+.btn:hover{transform:translateY(-3px)}
+.primary{background:var(--primary);color:var(--text);box-shadow:0 6px 18px rgba(201,121,203,0.08)}
+.ghost{background:transparent;border:2px solid rgba(74,74,74,0.06);color:var(--text)}
+.buy{background:linear-gradient(90deg,var(--secondary),var(--pop));color:#fff}
+
+/* Hero mockups */
+.hero-preview .stack{display:flex;flex-direction:column;gap:-40px;align-items:flex-end}
+.mockup img{width:320px;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,0.08);transform-origin:center;transition:transform .3s ease}
+.mockup img:nth-child(1){transform:rotate(-6deg);margin-left:0}
+.mockup img:nth-child(2){transform:rotate(4deg);margin-top:-48px}
+.mockup img:nth-child(3){transform:rotate(-2deg);margin-top:-48px}
+
+/* Products */
+.section-title{font-family:"Quicksand";font-size:1.5rem;margin-bottom:6px}
+.section-sub{color:var(--muted);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:linear-gradient(180deg,#fff,#FFF8FD);border-radius:16px;padding:12px;box-shadow:0 10px 24px rgba(170,140,200,0.06);display:flex;flex-direction:column}
+.card-img{width:100%;height:160px;object-fit:cover;border-radius:12px;margin-bottom:10px}
+.card-body h3{margin:0 0 8px 0;font-family:"Poppins",sans-serif}
+.card-body p{margin:0 0 12px 0;color:var(--muted)}
+
+/* Freebie */
+.freebie{margin-top:28px;padding:18px;border-radius:14px;background:linear-gradient(90deg, rgba(196,161,255,0.06), rgba(255,234,167,0.05))}
+.freebie-inner{display:flex;gap:20px;align-items:center}
+.freebie img{width:200px;border-radius:12px;box-shadow:0 12px 28px rgba(0,0,0,0.06)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start}
+.about-card{background:#fff;padding:14px;border-radius:12px;box-shadow:0 8px 20px rgba(170,140,200,0.04)}
+.about ul{padding-left:18px;margin:8px 0;color:var(--muted)}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+.contact-form label{display:block;margin-bottom:10px;font-size:0.95rem}
+input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(74,74,74,0.08);font-family:inherit}
+.contact-info{background:linear-gradient(180deg,#fff,#FFF8FD);padding:16px;border-radius:12px}
+
+/* Footer */
+.site-footer{padding:18px 0;background:transparent;border-top:1px solid rgba(0,0,0,0.03)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.footer-nav a{margin-left:12px;text-decoration:none;color:var(--muted)}
+
+/* Modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.24)}
+.modal[aria-hidden="false"]{display:flex}
+.modal-panel{background:white;padding:24px;border-radius:12px;max-width:420px;box-shadow:0 20px 60px rgba(0,0,0,0.18)}
+.modal .close{position:absolute;right:16px;top:16px;border:0;background:none;font-size:16px;cursor:pointer}
+
+/* Responsive tweaks */
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-preview{order: -1;display:flex;justify-content:center;margin-bottom:18px}
+  .about-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+}
+// script.js - small helper scripts: contact form and year update
+
+// Put current year in footer
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Basic contact form handler (demo only).
+// Replace with your preferred back-end or form provider (Formspree, Netlify Forms, EmailJS, etc.)
+function submitContact(e){
+  e.preventDefault();
+  const form = e.target;
+  const data = new FormData(form);
+  const payload = {
+    name: data.get('name'),
+    email: data.get('email'),
+    message: data.get('message')
+  };
+
+  // Demo: we'll just fake sending and show a modal.
+  // In production, call your serverless endpoint or form platform.
+  console.log('Contact submit', payload);
+
+  // Clear form
+  form.reset();
+  // show modal
+  const modal = document.getElementById('successModal');
+  modal.setAttribute('aria-hidden', 'false');
+}
+
+function closeModal(){
+  const modal = document.getElementById('successModal');
+  modal.setAttribute('aria-hidden', 'true');
+}
+
+
