@@ -62,7 +62,11 @@
     <!-- Products -->
     <section id="products" class="products container">
       <h2 class="section-title">Featured Packs</h2>
-      <p class="section-sub">Shop your favorite character-themed English note sets — instant digital downloads via Gumroad.</p>
+      <div style="background: linear-gradient(90deg, rgba(196,161,255,0.15), rgba(255,234,167,0.1)); padding: 12px 20px; border-radius: 12px; margin-bottom: 20px; text-align: center;">
+        <h3 style="margin: 0 0 4px 0; color: #C4A1FF; font-family: 'Quicksand', sans-serif;">🌸 Coming Soon! 🌸</h3>
+        <p style="margin: 0; color: #7a7a7a; font-size: 0.9rem;">These adorable study packs are currently being perfected and will be available soon!</p>
+      </div>
+      <p class="section-sub">Preview your favorite character-themed English note sets — full packs launching soon!</p>
 
       <div class="grid">
         <!-- Product Card 1 -->
@@ -72,7 +76,7 @@
             <h3>Stitch Grammar Pack</h3>
             <p>Grammar rules + cute examples, quizzes, and printable practice pages.</p>
             <!-- REPLACE gumroad link below with your product URL -->
-            <a class="btn buy" target="_blank" rel="noopener" href="https://gumroad.com/your-stitch-product-link">Buy on Gumroad</a>
+            <button class="btn buy" disabled style="opacity: 0.6; cursor: not-allowed;">Coming Soon</button>
           </div>
         </article>
 
@@ -82,7 +86,7 @@
           <div class="card-body">
             <h3>Hello Kitty Vocabulary Pack</h3>
             <p>Themed vocab lists, flashcards, and cute printable study sets.</p>
-            <a class="btn buy" target="_blank" rel="noopener" href="https://gumroad.com/your-hello-product-link">Buy on Gumroad</a>
+            <button class="btn buy" disabled style="opacity: 0.6; cursor: not-allowed;">Coming Soon</button>
           </div>
         </article>
 
@@ -92,7 +96,7 @@
           <div class="card-body">
             <h3>Anime Writing Pack</h3>
             <p>Writing prompts, structure guides, and sample paragraphs with themed art.</p>
-            <a class="btn buy" target="_blank" rel="noopener" href="https://gumroad.com/your-anime-product-link">Buy on Gumroad</a>
+            <button class="btn buy" disabled style="opacity: 0.6; cursor: not-allowed;">Coming Soon</button>
           </div>
         </article>
       </div>
@@ -107,12 +111,12 @@
       <div class="freebie-inner">
         <div class="freebie-copy">
           <h2>Free Sample Page</h2>
-          <p>Grab a free Hello Kitty sample page to try before you buy — add it to your digital planner or print it out.</p>
+          <p>Grab a free Naruto prefixes/suffixes and vocabulary sample page to try before you buy — add it to your digital planner or print it out.</p>
           <!-- Replace with Gumroad free product link OR an email capture -->
-          <a class="btn primary" target="_blank" rel="noopener" href="https://gumroad.com/your-free-product-link">Download Free Sample</a>
+          <a class="btn primary" target="_blank" rel="noopener" href="https://gumroad.com/your-free-product-link">Coming soon</a>
         </div>
         <div class="freebie-art">
-          <img src="assets/freebie-preview.png" alt="Free sample preview" />
+          <img src="assets/freebie-preview.png" alt="Naruto prefixes/suffixes sample preview" />
         </div>
       </div>
     </section>
@@ -122,7 +126,7 @@
       <h2 class="section-title">About Nai'Asia & Simplynotes</h2>
       <div class="about-grid">
         <div>
-          <p>Hi! I'm <strong>Nai’Asia</strong>, an 19-year-old creator who loves making studying pretty. Simplynotes started because studying felt boring — so I made notes that are cute, clear, and actually motivate you to open them.</p>
+          <p>Hi! I'm <strong>Nai'Asia</strong>, an 19-year-old creator who loves making studying pretty. Simplynotes started because studying felt boring — so I made notes that are cute, clear, and actually motivate you to open them.</p>
           <p>Every pack blends helpful English content with playful designs inspired by kawaii and anime culture. I'm launching small, testing what you love, and planning more subjects soon!</p>
         </div>
         <div class="about-card">
@@ -183,14 +187,14 @@
     <div class="modal-panel">
       <button class="close" aria-label="Close" onclick="closeModal()">✕</button>
       <h3>Thanks! 💖</h3>
-      <p>Your message was sent. I’ll get back to you as soon as I can.</p>
+      <p>Your message was sent. I'll get back to you as soon as I can.</p>
     </div>
   </div>
 
   <script src="script.js"></script>
 </body>
 </html>
-  /* Simplynotes branding CSS starter
+/* Simplynotes branding CSS starter
    Colors, typography, layout, and playful accents.
 */
 
@@ -342,5 +346,3 @@ function closeModal(){
   const modal = document.getElementById('successModal');
   modal.setAttribute('aria-hidden', 'true');
 }
-
-
